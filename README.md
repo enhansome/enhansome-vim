@@ -31,9 +31,9 @@ Plugins organized by section and ordered alphabetically.
 
 ## Plugin Management
 
-* [Vim-plug](https://github.com/junegunn/vim-plug) ⭐ 35,791 | 🐛 90 | 🌐 Vim Script | 📅 2026-11-07
-* [Vundle](https://github.com/gmarik/Vundle.vim) ⭐ 23,906 | 🐛 204 | 🌐 Vim Script | 📅 2024-07-30
-* [lazy.nvim](https://github.com/folke/lazy.nvim) ⭐ 21,804 | 🐛 75 | 🌐 Lua | 📅 2026-06-29
+* [Vim-plug](https://github.com/junegunn/vim-plug) ⭐ 35,792 | 🐛 90 | 🌐 Vim Script | 📅 2026-11-07
+* [Vundle](https://github.com/gmarik/Vundle.vim) ⭐ 23,905 | 🐛 204 | 🌐 Vim Script | 📅 2024-07-30
+* [lazy.nvim](https://github.com/folke/lazy.nvim) ⭐ 21,808 | 🐛 75 | 🌐 Lua | 📅 2026-06-29
 * [Pathogen](https://github.com/tpope/vim-pathogen) ⭐ 12,101 | 🐛 27 | 🌐 Vim Script | 📅 2022-08-24
 * [Dein.vim](https://github.com/Shougo/dein.vim) ⭐ 3,418 | 🐛 2 | 🌐 Vim Script | 📅 2026-11-25
 * [Neobundle](https://github.com/Shougo/neobundle.vim) ⭐ 2,277 | 🐛 0 | 🌐 Vim script | 📅 2018-07-26
@@ -41,7 +41,7 @@ Plugins organized by section and ordered alphabetically.
 
 ## Colors
 
-* [Gruvbox](https://github.com/morhetz/gruvbox) ⭐ 15,850 | 🐛 159 | 🌐 Vim Script | 📅 2026-09-18
+* [Gruvbox](https://github.com/morhetz/gruvbox) ⭐ 15,849 | 🐛 159 | 🌐 Vim Script | 📅 2026-09-18
 * [Solarized](https://github.com/altercation/vim-colors-solarized) ⭐ 6,585 | 🐛 132 | 🌐 VimL | 📅 2024-04-10
 * [onedark](https://github.com/joshdick/onedark.vim) ⭐ 4,006 | 🐛 27 | 🌐 Vim Script | 📅 2026-04-02
 * [Molokai](https://github.com/tomasr/molokai) ⭐ 3,618 | 🐛 36 | 🌐 VimL | 📅 2022-10-27
@@ -55,14 +55,14 @@ Plugins organized by section and ordered alphabetically.
 
 ### Editing
 
-* [Surround](https://github.com/tpope/vim-surround) ⭐ 14,108 | 🐛 140 | 🌐 Vim Script | 📅 2024-06-30
+* [Surround](https://github.com/tpope/vim-surround) ⭐ 14,109 | 🐛 140 | 🌐 Vim Script | 📅 2024-06-30
 * [NerdCommenter](https://github.com/scrooloose/nerdcommenter) ⭐ 5,001 | 🐛 102 | 🌐 Vim Script | 📅 2025-11-19
 * [Unimpaired](https://github.com/tpope/vim-unimpaired) ⭐ 3,461 | 🐛 56 | 🌐 Vim Script | 📅 2025-08-16
 * [EditorConfig](https://github.com/editorconfig/editorconfig-vim) ⭐ 3,163 | 🐛 44 | 🌐 Vim Script | 📅 2026-03-16
 * [Abolish](https://github.com/tpope/vim-abolish) ⭐ 2,964 | 🐛 38 | 🌐 Vim Script | 📅 2024-08-07
 * [Repeat](https://github.com/tpope/vim-repeat) ⭐ 2,717 | 🐛 30 | 🌐 Vim Script | 📅 2024-07-08
-* [IndentGuides](https://github.com/nathanaelkane/vim-indent-guides) ⭐ 2,653 | 🐛 46 | 🌐 Vim Script | 📅 2023-06-14
 * [Tabular](https://github.com/godlygeek/tabular) ⭐ 2,653 | 🐛 30 | 🌐 Vim Script | 📅 2024-07-03
+* [IndentGuides](https://github.com/nathanaelkane/vim-indent-guides) ⭐ 2,652 | 🐛 46 | 🌐 Vim Script | 📅 2023-06-14
 * [Targets](https://github.com/wellle/targets.vim) ⭐ 2,642 | 🐛 58 | 🌐 Vim Script | 📅 2024-07-10
 * [DelimitMate](https://github.com/Raimondi/delimitMate) ⭐ 1,993 | 🐛 49 | 🌐 Vim Script | 📅 2024-08-06
 * [Gundo](https://github.com/sjl/gundo.vim) ⭐ 1,468 | 🐛 3 | 🌐 Vim script | 📅 2022-01-29
@@ -79,13 +79,13 @@ Plugins organized by section and ordered alphabetically.
 
 ### File Management
 
-* [NERDTree](https://github.com/preservim/nerdtree) ⭐ 20,084 | 🐛 41 | 🌐 Vim Script | 📅 2025-09-26
-* [Vinegar](https://github.com/tpope/vim-vinegar) ⭐ 2,350 | 🐛 32 | 🌐 Vim script | 📅 2024-06-28
+* [NERDTree](https://github.com/preservim/nerdtree) ⭐ 20,085 | 🐛 41 | 🌐 Vim Script | 📅 2025-09-26
+* [Vinegar](https://github.com/tpope/vim-vinegar) ⭐ 2,351 | 🐛 32 | 🌐 Vim script | 📅 2024-06-28
 * [Dirvish](https://github.com/justinmk/vim-dirvish) ⭐ 1,270 | 🐛 19 | 🌐 Vim Script | 📅 2026-11-24
 
 ### Git
 
-* [Fugitive](https://github.com/tpope/vim-fugitive) ⭐ 21,829 | 🐛 143 | 🌐 Vim Script | 📅 2026-03-07
+* [Fugitive](https://github.com/tpope/vim-fugitive) ⭐ 21,831 | 🐛 143 | 🌐 Vim Script | 📅 2026-03-07
 * [vim-gitgutter](https://github.com/airblade/vim-gitgutter) ⭐ 8,517 | 🐛 2 | 🌐 Vim Script | 📅 2026-07-21
 
 ### Interface
@@ -99,8 +99,8 @@ Plugins organized by section and ordered alphabetically.
 
 ### Searching
 
-* [fzf](https://github.com/junegunn/fzf#as-vim-pluginc) ⭐ 84,555 | 🐛 341 | 🌐 Go | 📅 2026-11-24 ([highly recommended](https://github.com/junegunn/fzf#tips) ⭐ 84,555 | 🐛 341 | 🌐 Go | 📅 2026-11-24 to use [fd](https://github.com/sharkdp/fd) ⭐ 45,266 | 🐛 202 | 🌐 Rust | 📅 2026-11-28 and [ripgrep](https://github.com/BurntSushi/ripgrep) ⭐ 70,433 | 🐛 84 | 🌐 Rust | 📅 2026-11-24)
-* [CtrlP](https://github.com/ctrlpvim/ctrlp.vim) ⭐ 5,640 | 🐛 202 | 🌐 Vim Script | 📅 2026-07-25
+* [fzf](https://github.com/junegunn/fzf#as-vim-pluginc) ⭐ 84,649 | 🐛 342 | 🌐 Go | 📅 2026-11-24 ([highly recommended](https://github.com/junegunn/fzf#tips) ⭐ 84,649 | 🐛 342 | 🌐 Go | 📅 2026-11-24 to use [fd](https://github.com/sharkdp/fd) ⭐ 45,289 | 🐛 201 | 🌐 Rust | 📅 2026-11-28 and [ripgrep](https://github.com/BurntSushi/ripgrep) ⭐ 70,537 | 🐛 85 | 🌐 Rust | 📅 2026-11-24)
+* [CtrlP](https://github.com/ctrlpvim/ctrlp.vim) ⭐ 5,641 | 🐛 202 | 🌐 Vim Script | 📅 2026-07-25
 * [Ack](https://github.com/mileszs/ack.vim) ⭐ 3,072 | 🐛 85 | 🌐 Vim script | 📅 2024-03-12
 * [CtrlSF](https://github.com/dyng/ctrlsf.vim) ⭐ 1,627 | 🐛 20 | 🌐 Vim Script | 📅 2026-05-10
 * [Any-jump.vim](https://github.com/pechorin/any-jump.vim) ⭐ 1,129 | 🐛 36 | 🌐 Vim Script | 📅 2026-04-08
@@ -128,9 +128,9 @@ Plugins organized by section and ordered alphabetically.
 
 ### Syntax/Completion
 
-* [YouCompleteMe](https://github.com/Valloric/YouCompleteMe) ⭐ 25,878 | 🐛 41 | 🌐 Python | 📅 2026-11-17
-* [Coc](https://github.com/neoclide/coc.nvim) ⭐ 25,132 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-26
-* [Asynchronous Lint Engine](https://github.com/w0rp/ale) ⭐ 14,029 | 🐛 601 | 🌐 Vim Script | 📅 2026-10-20
+* [YouCompleteMe](https://github.com/Valloric/YouCompleteMe) ⭐ 25,879 | 🐛 41 | 🌐 Python | 📅 2026-11-17
+* [Coc](https://github.com/neoclide/coc.nvim) ⭐ 25,131 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-26
+* [Asynchronous Lint Engine](https://github.com/w0rp/ale) ⭐ 14,028 | 🐛 601 | 🌐 Vim Script | 📅 2026-10-20
 * [Syntastic](https://github.com/scrooloose/syntastic) ⚠️ Archived
 * [Neocomplete](https://github.com/Shougo/neocomplete.vim) ⭐ 2,717 | 🐛 1 | 🌐 Vim Script | 📅 2023-05-18
 * [TmuxComplete](https://github.com/wellle/tmux-complete.vim) ⭐ 519 | 🐛 14 | 🌐 Vim script | 📅 2022-08-12
@@ -196,10 +196,10 @@ Plugins organized by section and ordered alphabetically.
 
 ## Distributions
 
-* [LazyVim](https://github.com/LazyVim/LazyVim) ⭐ 27,938 | 🐛 88 | 🌐 Lua | 📅 2026-11-08
+* [LazyVim](https://github.com/LazyVim/LazyVim) ⭐ 27,942 | 🐛 88 | 🌐 Lua | 📅 2026-11-08
 * [spacevim](https://github.com/SpaceVim/SpaceVim) ⚠️ Archived
-* [LunarVim](https://github.com/lunarvim/lunarvim) ⭐ 19,239 | 🐛 33 | 🌐 Lua | 📅 2025-06-05
-* [spf13](https://github.com/spf13/spf13-vim) ⭐ 15,460 | 🐛 346 | 🌐 Vim Script | 📅 2026-06-12
+* [LunarVim](https://github.com/lunarvim/lunarvim) ⭐ 19,238 | 🐛 33 | 🌐 Lua | 📅 2025-06-05
+* [spf13](https://github.com/spf13/spf13-vim) ⭐ 15,461 | 🐛 346 | 🌐 Vim Script | 📅 2026-06-12
 * [Janus](https://github.com/carlhuda/janus) ⭐ 7,834 | 🐛 97 | 🌐 Vim script | 📅 2022-04-09
 * [init.nvim](https://github.com/Blacksuan19/init.nvim) ⭐ 426 | 🐛 0 | 🌐 Lua | 📅 2026-04-19
 * [wim](https://github.com/wolandark/wim) ⭐ 341 | 🐛 0 | 🌐 Vim Script | 📅 2024-11-09
@@ -225,4 +225,4 @@ Shameless plug for my vimrc [akrawchyk/dotfiles](https://github.com/akrawchyk/do
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._

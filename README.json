@@ -154,7 +154,7 @@
             "open_issues": 90,
             "owner": "junegunn",
             "repo": "vim-plug",
-            "stars": 35791,
+            "stars": 35792,
             "topics": [
               "vim"
             ]
@@ -177,7 +177,7 @@
             "open_issues": 204,
             "owner": "VundleVim",
             "repo": "Vundle.vim",
-            "stars": 23906,
+            "stars": 23905,
             "topics": []
           },
           "first_seen": "2026-08-29T01:44:06.082Z"
@@ -198,7 +198,7 @@
             "open_issues": 75,
             "owner": "folke",
             "repo": "lazy.nvim",
-            "stars": 21804,
+            "stars": 21808,
             "topics": [
               "neovim",
               "neovim-plugin",
@@ -320,7 +320,7 @@
             "open_issues": 159,
             "owner": "morhetz",
             "repo": "gruvbox",
-            "stars": 15850,
+            "stars": 15849,
             "topics": []
           },
           "first_seen": "2026-08-29T01:44:06.082Z"
@@ -541,7 +541,7 @@
                 "open_issues": 140,
                 "owner": "tpope",
                 "repo": "vim-surround",
-                "stars": 14108,
+                "stars": 14109,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:06.082Z"
@@ -663,27 +663,6 @@
             },
             {
               "node_type": "item",
-              "title": "IndentGuides",
-              "description": "preservim/vim-indent-guides",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "A Vim plugin for visually displaying indent levels in code",
-                "homepage": null,
-                "id": 1139610,
-                "language": "Vim Script",
-                "license": "MIT",
-                "last_commit": "2023-06-14T16:40:10Z",
-                "open_issues": 46,
-                "owner": "preservim",
-                "repo": "vim-indent-guides",
-                "stars": 2653,
-                "topics": []
-              },
-              "first_seen": "2026-08-29T01:44:06.082Z"
-            },
-            {
-              "node_type": "item",
               "title": "Tabular",
               "description": "godlygeek/tabular",
               "children": [],
@@ -699,6 +678,27 @@
                 "owner": "godlygeek",
                 "repo": "tabular",
                 "stars": 2653,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T01:44:06.082Z"
+            },
+            {
+              "node_type": "item",
+              "title": "IndentGuides",
+              "description": "preservim/vim-indent-guides",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A Vim plugin for visually displaying indent levels in code",
+                "homepage": null,
+                "id": 1139610,
+                "language": "Vim Script",
+                "license": "MIT",
+                "last_commit": "2023-06-14T16:40:10Z",
+                "open_issues": 46,
+                "owner": "preservim",
+                "repo": "vim-indent-guides",
+                "stars": 2652,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:06.082Z"
@@ -1040,7 +1040,7 @@
                 "open_issues": 41,
                 "owner": "preservim",
                 "repo": "nerdtree",
-                "stars": 20084,
+                "stars": 20085,
                 "topics": [
                   "file-management",
                   "file-manager",
@@ -1067,7 +1067,7 @@
                 "open_issues": 32,
                 "owner": "tpope",
                 "repo": "vim-vinegar",
-                "stars": 2350,
+                "stars": 2351,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:06.082Z"
@@ -1125,7 +1125,7 @@
                 "open_issues": 143,
                 "owner": "tpope",
                 "repo": "vim-fugitive",
-                "stars": 21829,
+                "stars": 21831,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:06.082Z"
@@ -1379,10 +1379,10 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-11-24T12:49:22Z",
-                "open_issues": 341,
+                "open_issues": 342,
                 "owner": "junegunn",
                 "repo": "fzf",
-                "stars": 84555,
+                "stars": 84649,
                 "topics": [
                   "bash",
                   "cli",
@@ -1414,7 +1414,7 @@
                 "open_issues": 202,
                 "owner": "ctrlpvim",
                 "repo": "ctrlp.vim",
-                "stars": 5640,
+                "stars": 5641,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:06.082Z"
@@ -1868,7 +1868,7 @@
                 "open_issues": 41,
                 "owner": "ycm-core",
                 "repo": "YouCompleteMe",
-                "stars": 25878,
+                "stars": 25879,
                 "topics": [
                   "code-analysis",
                   "code-completion",
@@ -1891,10 +1891,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-26T16:04:37Z",
-                "open_issues": 18,
+                "open_issues": 19,
                 "owner": "neoclide",
                 "repo": "coc.nvim",
-                "stars": 25132,
+                "stars": 25131,
                 "topics": [
                   "autocompletion",
                   "language-client",
@@ -1923,7 +1923,7 @@
                 "open_issues": 601,
                 "owner": "dense-analysis",
                 "repo": "ale",
-                "stars": 14029,
+                "stars": 14028,
                 "topics": [
                   "autocomplete",
                   "language-server-protocol",
@@ -2549,7 +2549,7 @@
             "open_issues": 88,
             "owner": "LazyVim",
             "repo": "LazyVim",
-            "stars": 27938,
+            "stars": 27942,
             "topics": [
               "neovim",
               "neovim-conf",
@@ -2605,7 +2605,7 @@
             "open_issues": 33,
             "owner": "LunarVim",
             "repo": "LunarVim",
-            "stars": 19239,
+            "stars": 19238,
             "topics": [
               "formatters",
               "hacktoberfest",
@@ -2643,7 +2643,7 @@
             "open_issues": 346,
             "owner": "spf13",
             "repo": "spf13-vim",
-            "stars": 15460,
+            "stars": 15461,
             "topics": []
           },
           "first_seen": "2026-08-29T01:44:06.082Z"
@@ -2735,7 +2735,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T23:38:06.383Z",
+    "last_updated": "2026-11-30T00:05:15.942Z",
     "original_repository_info": {
       "archived": false,
       "description": "The Vim plugin shortlist",
