@@ -154,7 +154,7 @@
             "open_issues": 90,
             "owner": "junegunn",
             "repo": "vim-plug",
-            "stars": 35792,
+            "stars": 35793,
             "topics": [
               "vim"
             ]
@@ -177,7 +177,7 @@
             "open_issues": 204,
             "owner": "VundleVim",
             "repo": "Vundle.vim",
-            "stars": 23905,
+            "stars": 23902,
             "topics": []
           },
           "first_seen": "2026-08-29T01:44:06.082Z"
@@ -195,10 +195,10 @@
             "language": "Lua",
             "license": "Apache-2.0",
             "last_commit": "2026-06-29T18:23:04Z",
-            "open_issues": 75,
+            "open_issues": 76,
             "owner": "folke",
             "repo": "lazy.nvim",
-            "stars": 21808,
+            "stars": 21822,
             "topics": [
               "neovim",
               "neovim-plugin",
@@ -225,7 +225,7 @@
             "open_issues": 27,
             "owner": "tpope",
             "repo": "vim-pathogen",
-            "stars": 12101,
+            "stars": 12102,
             "topics": []
           },
           "first_seen": "2026-08-29T01:44:06.082Z"
@@ -243,7 +243,7 @@
             "language": "Vim Script",
             "license": "MIT",
             "last_commit": "2026-11-25T00:54:01Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "Shougo",
             "repo": "dein.vim",
             "stars": 3418,
@@ -320,7 +320,7 @@
             "open_issues": 159,
             "owner": "morhetz",
             "repo": "gruvbox",
-            "stars": 15849,
+            "stars": 15850,
             "topics": []
           },
           "first_seen": "2026-08-29T01:44:06.082Z"
@@ -541,7 +541,7 @@
                 "open_issues": 140,
                 "owner": "tpope",
                 "repo": "vim-surround",
-                "stars": 14109,
+                "stars": 14108,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:06.082Z"
@@ -610,7 +610,7 @@
                 "open_issues": 44,
                 "owner": "editorconfig",
                 "repo": "editorconfig-vim",
-                "stars": 3163,
+                "stars": 3164,
                 "topics": [
                   "editorconfig",
                   "editorconfig-plugin",
@@ -839,7 +839,7 @@
                 "open_issues": 15,
                 "owner": "terryma",
                 "repo": "vim-expand-region",
-                "stars": 1125,
+                "stars": 1124,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:06.082Z"
@@ -1125,7 +1125,7 @@
                 "open_issues": 143,
                 "owner": "tpope",
                 "repo": "vim-fugitive",
-                "stars": 21831,
+                "stars": 21833,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:06.082Z"
@@ -1180,7 +1180,7 @@
                 "open_issues": 38,
                 "owner": "vim-airline",
                 "repo": "vim-airline",
-                "stars": 17961,
+                "stars": 17960,
                 "topics": [
                   "statusline",
                   "tabline",
@@ -1378,11 +1378,11 @@
                 "id": 13807606,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-24T12:49:22Z",
+                "last_commit": "2026-12-01T05:07:35Z",
                 "open_issues": 342,
                 "owner": "junegunn",
                 "repo": "fzf",
-                "stars": 84649,
+                "stars": 84685,
                 "topics": [
                   "bash",
                   "cli",
@@ -1611,8 +1611,8 @@
                 "id": 28048077,
                 "language": "Vim Script",
                 "license": "MIT",
-                "last_commit": "2026-11-26T14:05:03Z",
-                "open_issues": 102,
+                "last_commit": "2026-11-30T20:58:26Z",
+                "open_issues": 104,
                 "owner": "vim-test",
                 "repo": "vim-test",
                 "stars": 3166,
@@ -1751,7 +1751,7 @@
                 "open_issues": 128,
                 "owner": "easymotion",
                 "repo": "vim-easymotion",
-                "stars": 7739,
+                "stars": 7740,
                 "topics": [
                   "vim",
                   "vim-easymotion",
@@ -1776,7 +1776,7 @@
                 "open_issues": 14,
                 "owner": "justinmk",
                 "repo": "vim-sneak",
-                "stars": 3543,
+                "stars": 3545,
                 "topics": [
                   "motion",
                   "navigation",
@@ -1868,7 +1868,7 @@
                 "open_issues": 41,
                 "owner": "ycm-core",
                 "repo": "YouCompleteMe",
-                "stars": 25879,
+                "stars": 25881,
                 "topics": [
                   "code-analysis",
                   "code-completion",
@@ -1890,11 +1890,11 @@
                 "id": 131770422,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T16:04:37Z",
-                "open_issues": 19,
+                "last_commit": "2026-11-30T16:04:52Z",
+                "open_issues": 18,
                 "owner": "neoclide",
                 "repo": "coc.nvim",
-                "stars": 25131,
+                "stars": 25132,
                 "topics": [
                   "autocompletion",
                   "language-client",
@@ -1923,7 +1923,7 @@
                 "open_issues": 601,
                 "owner": "dense-analysis",
                 "repo": "ale",
-                "stars": 14028,
+                "stars": 14027,
                 "topics": [
                   "autocomplete",
                   "language-server-protocol",
@@ -1985,7 +1985,7 @@
                 "open_issues": 1,
                 "owner": "Shougo",
                 "repo": "neocomplete.vim",
-                "stars": 2717,
+                "stars": 2718,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:06.082Z"
@@ -2105,7 +2105,7 @@
                 "open_issues": 44,
                 "owner": "fatih",
                 "repo": "vim-go",
-                "stars": 16216,
+                "stars": 16219,
                 "topics": [
                   "go",
                   "golang",
@@ -2549,7 +2549,7 @@
             "open_issues": 88,
             "owner": "LazyVim",
             "repo": "LazyVim",
-            "stars": 27942,
+            "stars": 27941,
             "topics": [
               "neovim",
               "neovim-conf",
@@ -2577,7 +2577,7 @@
             "open_issues": 5,
             "owner": "wsdjeg",
             "repo": "SpaceVim",
-            "stars": 20158,
+            "stars": 20156,
             "topics": [
               "neovim",
               "neovim-plugin",
@@ -2605,7 +2605,7 @@
             "open_issues": 33,
             "owner": "LunarVim",
             "repo": "LunarVim",
-            "stars": 19238,
+            "stars": 19237,
             "topics": [
               "formatters",
               "hacktoberfest",
@@ -2735,7 +2735,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:05:15.942Z",
+    "last_updated": "2026-12-01T08:29:50.498Z",
     "original_repository_info": {
       "archived": false,
       "description": "The Vim plugin shortlist",
